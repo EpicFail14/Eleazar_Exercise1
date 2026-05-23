@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.11.35312.102
+# Visual Studio Version 18
+VisualStudioVersion = 18.6.11806.211 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "week-1", "week-1", "{A6555F1A-B1AA-4432-BEFA-4312196DC09E}"
 EndProject
@@ -38,6 +38,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "lab8", "lab8\lab8.csproj", "{2CC0B5AB-7F1A-43A0-98B8-27868DE7FD53}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "lab9", "lab9\lab9.csproj", "{13A24C84-D906-44B6-92CD-4D88BF2B8F9A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookstoreTests", "BookstoreTests\BookstoreTests.csproj", "{B3F49AEB-3DA5-4F8D-BA76-96C5103FBF0C}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -81,6 +83,10 @@ Global
 		{13A24C84-D906-44B6-92CD-4D88BF2B8F9A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{13A24C84-D906-44B6-92CD-4D88BF2B8F9A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{13A24C84-D906-44B6-92CD-4D88BF2B8F9A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B3F49AEB-3DA5-4F8D-BA76-96C5103FBF0C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B3F49AEB-3DA5-4F8D-BA76-96C5103FBF0C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B3F49AEB-3DA5-4F8D-BA76-96C5103FBF0C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B3F49AEB-3DA5-4F8D-BA76-96C5103FBF0C}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -95,6 +101,7 @@ Global
 		{C654B4EF-0A5C-4974-842A-AF5ACD0E038A} = {4815CF74-65A6-4B6B-9F4A-54FF5E1DCF08}
 		{2CC0B5AB-7F1A-43A0-98B8-27868DE7FD53} = {D5BF8E08-2401-4559-B3AC-FAEB9588103B}
 		{13A24C84-D906-44B6-92CD-4D88BF2B8F9A} = {39C3DAE7-6AAD-4602-BC26-D0CDFCCF20E1}
+		{B3F49AEB-3DA5-4F8D-BA76-96C5103FBF0C} = {91991023-A88C-4C94-81EC-F2163B40F27F}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {3CACC9D6-DA0E-4BAF-B290-8F083C750B50}

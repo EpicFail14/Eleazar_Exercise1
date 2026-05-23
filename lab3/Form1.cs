@@ -6,53 +6,6 @@ namespace lab3
         {
             InitializeComponent();
         }
-        public class Book
-        {
-            public string Title { get; set; }
-            public string Author { get; set; }
-
-            public virtual string GetInfo()
-            {
-                return $"{Title} by {Author}";
-            }
-        }
-        public class Magazine : Book
-        {
-            public int IssueNumber { get; set; }
-
-            public override string GetInfo()
-            {
-                return $"{Title} - Issue #{IssueNumber}";
-            }
-        }
-        public class Ebook : Book
-        {
-            public double FileSizeMB { get; set; }
-
-            public override string GetInfo()
-            {
-                return $"{Title} - {FileSizeMB} MB Ebook";
-            }
-        }
-        public class Textbook : Book
-        {
-            public string Subject { get; set; }
-
-            public override string GetInfo()
-            {
-                return $"{Title} by {Author} - Subject: {Subject}";
-            }
-        }
-        public class AudioBook : Book
-        {
-            public string Duration { get; set; }
-            public string Narrator { get; set; }
-
-            public override string GetInfo()
-            {
-                return $"{Title} by {Author} - Duration: {Duration} - Narrator: {Narrator}";
-            }
-        }
 
         private void btnShowInfo_Click(object sender, EventArgs e)
         {
@@ -69,12 +22,14 @@ namespace lab3
                 new Magazine
                 {
                     Title = "Tech Weekly",
+                    Author = "Jane Smith",
                     IssueNumber = 45
                 },
 
                 new Ebook
                 {
                     Title = "Learn OOP",
+                    Author = "Mike Ross",
                     FileSizeMB = 15.5
                 },
 
@@ -98,6 +53,77 @@ namespace lab3
             {
                 listBox1.Items.Add(book.GetInfo());
             }
+        }
+    }
+
+    public class Book
+    {
+        public string Title { get; set; } = "";
+        public string Author { get; set; } = "";
+
+        public virtual string GetInfo()
+        {
+            return $"{Title} by {Author}";
+        }
+    }
+
+    public class Magazine : Book
+    {
+        private int issueNumber;
+
+        public int IssueNumber
+        {
+            get { return issueNumber; }
+            set
+            {
+                if (value < 0)
+                    throw new ArgumentException("Issue number cannot be negative.");
+
+                issueNumber = value;
+            }
+        }
+
+        public override string GetInfo()
+        {
+            return $"{Title} by {Author} - Issue #{IssueNumber}";
+        }
+    }
+
+    public class Ebook : Book
+    {
+        public double FileSizeMB { get; set; }
+
+        public override string GetInfo()
+        {
+            return $"{Title} by {Author} - {FileSizeMB} MB Ebook";
+        }
+    }
+
+    public class Textbook : Book
+    {
+        private string subject = "";
+
+        public string Subject
+        {
+            get { return subject; }
+            set
+            {
+                if (string.IsNullOrWhiteSpace(value))
+                    throw new ArgumentException("Subject cannot be empty.");
+
+                subject = value;
+            }
+        }
+    }
+
+    public class AudioBook : Book
+    {
+        public string Duration { get; set; } = "";
+        public string Narrator { get; set; } = "";
+
+        public override string GetInfo()
+        {
+            return $"{Title} by {Author} - Duration: {Duration} - Narrator: {Narrator}";
         }
     }
 }
